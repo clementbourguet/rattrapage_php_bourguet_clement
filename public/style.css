@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dbcdf0;
+  color: #5a32b9;
+}
+
+header {
+  background-color: #5a32b9;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 15px;
+}
+nav a:hover {
+  background: #9e88d1;
+  border-radius: 9px;
+}
+li {
+  list-style: none;
+}
+
+nav li {
+  margin: 0 15px;
+}
+ul {
+  display: flex;
+  padding: 0;
+  flex-direction: row;
+}
+main {
+  display: flex;
+  justify-content: center;
+  padding-top: 25px;
+  flex-direction: column;
+  align-items: center;
+}
+table {
+  border-collapse: separate;
+  border-spacing: 30px;
+}
+main h1 {
+  text-align: center;
+}
+
+h2 {
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  text-shadow: 3px 1px 4px #6c579e;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(18, 17, 17, 0.175);
+}
+form h2,
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="submit"] {
+  padding: 6px;
+  border: 1px solid #a691d5;
+  border-radius: 5px;
+}
+form input[type="submit"] {
+  background: #5a32b9;
+  color: white;
+  cursor: pointer;
+}
+textarea {
+  width: 300px;
+  height: 150px;
+  border: 1px solid #a691d5;
+}
+.error {
+  color: red;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+img {
+    max-width: 300px;
+    height: 320px;
+}
